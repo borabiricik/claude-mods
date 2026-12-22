@@ -7,6 +7,11 @@
       "name": "typing-speed",
       "source": "./plugins/typing-speed",
       "description": "Live typing speedometer, offline spell check, per-prompt result card and a /typing stats pane"
+    },
+    {
+      "name": "agent-office",
+      "source": "./plugins/agent-office",
+      "description": "A small pixel-art worker on every subagent's row that reads, types, hammers, searches or thinks as the agent does"
     }
   ]
 }

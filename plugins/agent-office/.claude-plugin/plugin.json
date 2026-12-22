@@ -1,0 +1,12 @@
+{
+  "name": "agent-office",
+  "displayName": "Agent Office",
+  "version": "0.1.0",
+  "description": "A small pixel-art worker on every subagent's row, reading, typing, hammering, searching or thinking as the agent itself does, beside its current tool, model, time and context use",
+  "author": { "name": "Bora Biricik", "url": "https://github.com/borabiricik" },
+  "homepage": "https://github.com/borabiricik/claude-mods/tree/main/plugins/agent-office",
+  "repository": "https://github.com/borabiricik/claude-mods",
+  "license": "MIT",
+  "keywords": ["mod", "subagents", "pixel-art", "animation", "status"],
+  "types": "./types/index.d.ts"
+}
