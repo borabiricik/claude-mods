@@ -7,6 +7,8 @@
 | [typing-speed](plugins/typing-speed) | A live typing speedometer above the prompt, offline spell check in your system language, a result card after each prompt (WPM, CPM, accuracy, typos, personal bests) and a `/typing` stats pane |
 | [agent-office](plugins/agent-office) | A small pixel-art worker on every subagent's row that reads, types, hammers, searches or thinks as the agent itself does, beside its current tool, model, time and context use |
 
+![Agent Office: five pixel-art workers, one for each kind of work](plugins/agent-office/assets/office.gif)
+
 ## Install
 
 Requires Claude Code v2.1.287 or later.
